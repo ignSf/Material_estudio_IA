@@ -1,0 +1,12 @@
+# Datasets and large compressed files
+*.tar.gz
+*.zip
+*.rar
+simpsons/
+simpsons_testset/
+simpsons_train/
+simpsons_test/
+
+# System and notebook checkpoints
+.ipynb_checkpoints/
+.virtual_documents/
